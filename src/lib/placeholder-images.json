@@ -1,0 +1,76 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-background",
+      "description": "A bright and modern dental clinic reception area, clean and welcoming.",
+      "imageUrl": "https://images.unsplash.com/photo-1629909614456-6b1c5c94cecc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxkZW50YWwlMjBjbGluaWN8ZW58MHx8fHwxNzYwNzQ4MjczfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dental clinic"
+    },
+    {
+      "id": "about-clinic",
+      "description": "A professional and friendly dentist smiling in a modern clinic environment.",
+      "imageUrl": "https://i.postimg.cc/25sRmVmT/Rohit-Photo-(1).jpg",
+      "imageHint": "dentist smiling"
+    },
+    {
+      "id": "gallery-implant-before",
+      "description": "Before photo of a dental implant procedure, showing a gap in teeth.",
+      "imageUrl": "https://images.unsplash.com/photo-1612283105859-6e2585710acd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx0ZWV0aCUyMGJlZm9yZXxlbnwwfHx8fDE3NjA4MDA4NDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "teeth before"
+    },
+    {
+      "id": "gallery-implant-after",
+      "description": "After photo of a dental implant procedure, showing a complete, healthy smile.",
+      "imageUrl": "https://images.unsplash.com/photo-1720285456347-4928721059b6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzbWlsZSUyMGFmdGVyfGVufDB8fHx8MTc2MDgwMDg0NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smile after"
+    },
+    {
+      "id": "gallery-whitening-before",
+      "description": "Before photo of a teeth whitening procedure, showing discolored teeth.",
+      "imageUrl": "https://images.unsplash.com/photo-1573227902384-c7dd304814da?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx5ZWxsb3clMjB0ZWV0aHxlbnwwfHx8fDE3NjA4MDA4NDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "yellow teeth"
+    },
+    {
+      "id": "gallery-whitening-after",
+      "description": "After photo of a teeth whitening procedure, showing bright, white teeth.",
+      "imageUrl": "https://images.unsplash.com/photo-1740133151056-099bc811fa23?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx3aGl0ZSUyMHNtaWxlfGVufDB8fHx8MTc2MDgwMDg0NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "white smile"
+    },
+    {
+      "id": "gallery-makeover-before",
+      "description": "Before photo of a smile makeover, showing uneven teeth.",
+      "imageUrl": "https://images.unsplash.com/photo-1664529842482-1ad3ee2d8796?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y3Jvb2tlZCUyMHRlZXRofGVufDB8fHx8MTc2MDgwMDg0NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "crooked teeth"
+    },
+    {
+      "id": "gallery-makeover-after",
+      "description": "After photo of a smile makeover, showing a perfectly aligned smile.",
+      "imageUrl": "https://images.unsplash.com/photo-1639479965482-dfa2aa225adb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwZXJmZWN0JTIwc21pbGV8ZW58MHx8fHwxNzYwNzYwMzc4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "perfect smile"
+    },
+    {
+      "id": "testimonial-avatar-1",
+      "description": "Avatar for a smiling female patient.",
+      "imageUrl": "https://images.unsplash.com/photo-1711645169736-53327e726205?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx3b21hbiUyMHNtaWxpbmd8ZW58MHx8fHwxNzYwNzMwODcwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman smiling"
+    },
+    {
+      "id": "testimonial-avatar-2",
+      "description": "Avatar for a smiling male patient.",
+      "imageUrl": "https://images.unsplash.com/photo-1623184663110-89ba5b565eb6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtYW4lMjBzbWlsaW5nfGVufDB8fHx8MTc2MDczMTU5NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man smiling"
+    },
+    {
+      "id": "testimonial-avatar-3",
+      "description": "Avatar for a happy patient.",
+      "imageUrl": "https://images.unsplash.com/photo-1656582117510-3a177bf866c3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwZXJzb24lMjBoYXBweXxlbnwwfHx8fDE3NjA3MzIzNDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person happy"
+    },
+    {
+      "id": "happy-client",
+      "description": "A happy client with the dentist.",
+      "imageUrl": "https://images.unsplash.com/photo-1560250056-07ba64664864?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxoYXBweSUyMGNsaWVudHxlbnwwfHx8fDE3NjMyNDAxNDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "happy client"
+    }
+  ]
+}
